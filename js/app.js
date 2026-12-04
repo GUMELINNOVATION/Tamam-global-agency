@@ -4,6 +4,8 @@
 
 function windowScroll() {
   const navbar = document.getElementById("navbar");
+  if (!navbar) return;
+
   if (
     document.body.scrollTop >= 50 ||
     document.documentElement.scrollTop >= 50
@@ -14,10 +16,39 @@ function windowScroll() {
   }
 }
 
-window.addEventListener('scroll', (ev) => {
-  ev.preventDefault();
+window.addEventListener('scroll', () => {
   windowScroll();
-})
+});
+
+const menuButton = document.getElementById("menu-btn");
+const navLinks = document.getElementById("nav-links");
+
+if (menuButton && navLinks) {
+  const closeMenu = () => {
+    navLinks.classList.remove("open");
+    menuButton.setAttribute("aria-expanded", "false");
+    menuButton.setAttribute("aria-label", "Open navigation menu");
+  };
+
+  menuButton.addEventListener("click", () => {
+    const isOpen = navLinks.classList.toggle("open");
+    menuButton.setAttribute("aria-expanded", String(isOpen));
+    menuButton.setAttribute(
+      "aria-label",
+      isOpen ? "Close navigation menu" : "Open navigation menu"
+    );
+  });
+
+  navLinks.addEventListener("click", (event) => {
+    if (event.target instanceof Element && event.target.closest("a")) {
+      closeMenu();
+    }
+  });
+
+  document.addEventListener("keydown", (event) => {
+    if (event.key === "Escape") closeMenu();
+  });
+}
 
 
 
@@ -28,16 +59,18 @@ window.addEventListener('scroll', (ev) => {
 //
 
 const btn = document.getElementById("mode");
-btn.addEventListener("click", (e) => {
-  let theme = localStorage.getItem("theme");
-  if (theme == "light" || theme == "") {
-    document.body.setAttribute("data-layout-mode", "dark");
-    localStorage.setItem("theme", "dark");
-  } else {
-    document.body.removeAttribute("data-layout-mode");
-    localStorage.setItem("theme", "light");
-  }
-});
+if (btn) {
+  btn.addEventListener("click", () => {
+    let theme = localStorage.getItem("theme");
+    if (theme == "light" || theme == "") {
+      document.body.setAttribute("data-layout-mode", "dark");
+      localStorage.setItem("theme", "dark");
+    } else {
+      document.body.removeAttribute("data-layout-mode");
+      localStorage.setItem("theme", "light");
+    }
+  });
+}
 
 
 

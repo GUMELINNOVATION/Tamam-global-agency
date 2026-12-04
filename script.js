@@ -1,21 +1,38 @@
 const container = document.getElementById("container");
-const registerBtn = document.getElementById("register");
-const loginBtn = document.getElementById("login");
+const registerButton = document.getElementById("register");
+const loginButton = document.getElementById("login-btn");
+const mobileRegisterButton = document.getElementById("mobile-register");
+const mobileLoginButton = document.getElementById("mobile-login");
 
-registerBtn.addEventListener("click", () => {
-  container.classList.add("active");
-});
+if (container && registerButton) {
+  registerButton.addEventListener("click", () => {
+    container.classList.add("active");
+  });
+}
 
-loginBtn.addEventListener("click", () => {
-  container.classList.remove("active");
-});
+if (container && loginButton) {
+  loginButton.addEventListener("click", () => {
+    container.classList.remove("active");
+  });
+}
 
-// Event listener for Sign Up button
-document.getElementById("signup-btn").addEventListener("click", function () {
-  window.location.href = "home.html"; // Navigate to home page
-});
+if (container && mobileRegisterButton) {
+  mobileRegisterButton.addEventListener("click", () => {
+    container.classList.add("active");
+  });
+}
 
-// Event listener for Sign In button
-document.getElementById("signin-btn").addEventListener("click", function () {
-  window.location.href = "home.html"; // Navigate to home page
-});
+if (container && mobileLoginButton) {
+  mobileLoginButton.addEventListener("click", () => {
+    container.classList.remove("active");
+  });
+}
+
+const signupButton = document.getElementById("signup-btn");
+const signinButton = document.getElementById("signin-btn");
+const returnToHome = () => {
+  window.location.href = "index-home.html";
+};
+
+signupButton?.addEventListener("click", returnToHome);
+signinButton?.addEventListener("click", returnToHome);

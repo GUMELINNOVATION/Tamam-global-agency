@@ -3,206 +3,182 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Application Form</title>
+    <meta
+      name="description"
+      content="Share your study-abroad goals with Tamam Global Consult."
+    />
+    <title>University Application | Tamam Global Consult</title>
     <link rel="stylesheet" href="css/css/admission.css" />
   </head>
   <body>
-    <!-- Application Form -->
-    <!-- <form>
-      <h2>Application Form</h2>
+    <header class="application-nav">
+      <a class="application-brand" href="index-home.html" aria-label="Tamam Global Consult home">
+        <img src="picture/tamam-logo.svg" alt="Tamam Global Consult" />
+      </a>
+      <a class="back-home" href="index-home.html">
+        Back to home <span aria-hidden="true">↗</span>
+      </a>
+    </header>
 
-      <div>
-        <label for="first-name">First Name:</label>
-        <input type="text" id="first-name" placeholder="First Name" required />
+    <main class="application-layout">
+      <section class="application-intro" aria-labelledby="application-title">
+        <p class="eyebrow"><span aria-hidden="true"></span> University admissions</p>
+        <h1 id="application-title">Make room for <span>what’s next.</span></h1>
+        <p class="intro-copy">
+          Tell us what you’re hoping to study. Our team can help you explore
+          your options and plan the next steps toward studying abroad.
+        </p>
 
-        <label for="last-name">Last Name:</label>
-        <input type="text" id="last-name" placeholder="Last Name" required />
-      </div>
+        <figure class="application-photo">
+          <img
+            src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=1200&q=85"
+            alt="Students working together around a table"
+            loading="lazy"
+          />
+          <figcaption>
+            <span class="photo-check" aria-hidden="true">✓</span>
+            A clearer path to your next chapter
+          </figcaption>
+        </figure>
 
-      <div>
-        <label for="dob">Date of Birth:</label>
-        <input type="date" id="dob" required />
-      </div>
+        <p class="application-step">
+          <span>01</span>
+          Start with your goals. We’ll take it one step at a time.
+        </p>
+      </section>
 
-      <div>
-        <label for="country">Country:</label>
-        <select id="country" required>
-          <option>United States</option>
-          <option>Canada</option>
-          <option>United Kingdom</option>
-          <option>Australia</option>
-          <option>Germany</option>
-          <option>France</option>
-          <option>India</option>
-          <option>China</option>
-          <option>Japan</option>
-          <option>Brazil</option>
-        </select>
-      </div>
-
-      <div>
-        <label for="university">University:</label>
-        <input type="text" id="university" placeholder="University" required />
-      </div>
-
-      <div>
-        <label for="program">Program:</label>
-        <select id="program" required>
-          <option>Degree</option>
-          <option>Others</option>
-        </select>
-      </div>
-
-      <div>
-        <label for="course">Course:</label>
-        <select id="course" required>
-          <option>Computer Science</option>
-          <option>Business Administration</option>
-          <option>Engineering</option>
-          <option>Medicine</option>
-          <option>Law</option>
-          <option>Psychology</option>
-          <option>Finance</option>
-          <option>Education</option>
-        </select>
-      </div>
-
-      <div>
-        <label for="scholarship">Scholarship Level:</label>
-        <select id="scholarship" required>
-          <option>100%</option>
-          <option>50%</option>
-          <option>0%</option>
-        </select>
-      </div>
-
-      <div>
-        <label for="budget">Budget:</label>
-        <input
-          type="number"
-          id="budget"
-          placeholder="Enter your budget"
-          required
-        />
-      </div>
-
-      <div>
-        <label for="semester">Semester for Starting:</label>
-        <select id="semester" required>
-          <option>Spring</option>
-          <option>Summer</option>
-          <option>Fall</option>
-          <option>Winter</option>
-        </select>
-      </div>
-
-      <div>
-        <label for="additional-info">Additional Information:</label>
-        <textarea
-          id="additional-info"
-          placeholder="Additional Information"
-        ></textarea>
-      </div>
-
-      <button type="submit">Submit</button>
-    </form> -->
-    <form class="px-7 h-screen grid justify-center items-center">
-        <div class="grid gap-6" id="form">
-          <h2 class="text-center text-2xl font-bold">Application Form</h2>
-      
-          <div class="w-full flex gap-3">
-            <div class="w-full">
-              <label for="First-Name">First Name:</label>
-              <input class="capitalize shadow-2xl p-3 ex w-full outline-none focus:border-solid focus:border-[1px] border-[#035ec5] placeholder:text-black" type="text" placeholder="First Name" id="First-Name" name="First-Name" required>
-            </div>
-            <div class="w-full">
-              <label for="Last-Name">Last Name:</label>
-              <input class="p-3 capitalize shadow-2xl glass w-full placeholder:text-black outline-none focus:border-solid focus:border-[1px] border-[#035ec5]" type="text" placeholder="Last Name" id="Last-Name" name="Last-Name">
-            </div>
-          </div>
-      
-          <div>
-            <label for="dob">Date of Birth:</label>
-            <input class="p-3 shadow-2xl glass w-full placeholder:text-black outline-none focus:border-solid border-[#035ec5] focus:border-[1px]" type="date" id="dob" required>
-          </div>
-      
-          <div>
-            <label for="country">Country:</label>
-            <select id="country" class="p-3 shadow-2xl glass w-full placeholder:text-black outline-none focus:border-solid border-[#035ec5]" required>
-              <option>United States</option>
-              <option>Canada</option>
-              <option>United Kingdom</option>
-              <option>Australia</option>
-              <option>Germany</option>
-              <option>France</option>
-              <option>India</option>
-              <option>China</option>
-              <option>Japan</option>
-              <option>Brazil</option>
-            </select>
-          </div>
-      
-          <div>
-            <label for="university">University:</label>
-            <input class="p-3 shadow-2xl glass w-full placeholder:text-black outline-none focus:border-solid border-[#035ec5]" type="text" id="university" placeholder="University" required>
-          </div>
-      
-          <div>
-            <label for="program">Program:</label>
-            <select id="program" class="p-3 shadow-2xl glass w-full placeholder:text-black outline-none focus:border-solid border-[#035ec5]" required>
-              <option>Degree</option>
-              <option>Others</option>
-            </select>
-          </div>
-      
-          <div>
-            <label for="course">Course:</label>
-            <select id="course" class="p-3 shadow-2xl glass w-full placeholder:text-black outline-none focus:border-solid border-[#035ec5]" required>
-              <option>Computer Science</option>
-              <option>Business Administration</option>
-              <option>Engineering</option>
-              <option>Medicine</option>
-              <option>Law</option>
-              <option>Psychology</option>
-              <option>Finance</option>
-              <option>Education</option>
-            </select>
-          </div>
-      
-          <div>
-            <label for="scholarship">Scholarship Level:</label>
-            <select id="scholarship" class="p-3 shadow-2xl glass w-full placeholder:text-black outline-none focus:border-solid border-[#035ec5]" required>
-              <option>100%</option>
-              <option>50%</option>
-              <option>0%</option>
-            </select>
-          </div>
-      
-          <div>
-            <label for="budget">Budget:</label>
-            <input class="p-3 shadow-2xl glass w-full placeholder:text-black outline-none focus:border-solid border-[#035ec5]" type="number" id="budget" placeholder="Enter your budget" required>
-          </div>
-      
-          <div>
-            <label for="semester">Semester for Starting:</label>
-            <select id="semester" class="p-3 shadow-2xl glass w-full placeholder:text-black outline-none focus:border-solid border-[#035ec5]" required>
-              <option>Spring</option>
-              <option>Summer</option>
-              <option>Fall</option>
-              <option>Winter</option>
-            </select>
-          </div>
-      
-          <div>
-            <label for="additional-info">Additional Information:</label>
-            <textarea id="additional-info" class="p-3 shadow-2xl glass w-full placeholder:text-black outline-none focus:border-solid border-[#035ec5]" placeholder="Additional Information"></textarea>
-          </div>
-      
-          <button class="outline-none glass shadow-2xl w-full p-3 bg-[#ffffff42] hover:border-[#035ec5] hover:border-solid hover:border-[1px] hover:text-[#035ec5] font-bold" type="submit">Submit</button>
+      <section class="application-card" aria-labelledby="form-title">
+        <div class="form-heading">
+          <p class="form-kicker">Your application</p>
+          <h2 id="form-title">Tell us about your plans</h2>
+          <p>Complete the details below so we can understand what you’re looking for.</p>
         </div>
-      </form>
-      
-      </div>
-    </form>
+
+        <form class="application-form">
+          <div class="field-grid">
+            <div class="form-field">
+              <label for="First-Name">First name</label>
+              <input
+                type="text"
+                id="First-Name"
+                name="First-Name"
+                placeholder="e.g. Amina"
+                autocomplete="given-name"
+                required
+              />
+            </div>
+
+            <div class="form-field">
+              <label for="Last-Name">Last name</label>
+              <input
+                type="text"
+                id="Last-Name"
+                name="Last-Name"
+                placeholder="e.g. Bello"
+                autocomplete="family-name"
+              />
+            </div>
+
+            <div class="form-field">
+              <label for="dob">Date of birth</label>
+              <input type="date" id="dob" autocomplete="bday" required />
+            </div>
+
+            <div class="form-field">
+              <label for="country">Preferred country</label>
+              <select id="country" required>
+                <option selected>United States</option>
+                <option>Canada</option>
+                <option>United Kingdom</option>
+                <option>Australia</option>
+                <option>Germany</option>
+                <option>France</option>
+                <option>India</option>
+                <option>China</option>
+                <option>Japan</option>
+                <option>Brazil</option>
+              </select>
+            </div>
+
+            <div class="form-field field-wide">
+              <label for="university">University</label>
+              <input
+                type="text"
+                id="university"
+                placeholder="Enter a university name"
+                autocomplete="organization"
+                required
+              />
+            </div>
+
+            <div class="form-field">
+              <label for="program">Program level</label>
+              <select id="program" required>
+                <option selected>Degree</option>
+                <option>Others</option>
+              </select>
+            </div>
+
+            <div class="form-field">
+              <label for="course">Course of interest</label>
+              <select id="course" required>
+                <option>Computer Science</option>
+                <option>Business Administration</option>
+                <option>Engineering</option>
+                <option>Medicine</option>
+                <option>Law</option>
+                <option>Psychology</option>
+                <option>Finance</option>
+                <option>Education</option>
+              </select>
+            </div>
+
+            <div class="form-field">
+              <label for="scholarship">Scholarship level</label>
+              <select id="scholarship" required>
+                <option>100%</option>
+                <option>50%</option>
+                <option>0%</option>
+              </select>
+            </div>
+
+            <div class="form-field">
+              <label for="budget">Approximate budget</label>
+              <input
+                type="number"
+                id="budget"
+                min="0"
+                placeholder="Enter your budget"
+                inputmode="decimal"
+                required
+              />
+            </div>
+
+            <div class="form-field field-wide">
+              <label for="semester">Preferred start semester</label>
+              <select id="semester" required>
+                <option>Spring</option>
+                <option>Summer</option>
+                <option>Fall</option>
+                <option>Winter</option>
+              </select>
+            </div>
+
+            <div class="form-field field-wide">
+              <label for="additional-info">Anything else we should know?</label>
+              <textarea
+                id="additional-info"
+                rows="4"
+                placeholder="Share any questions or details about your plans"
+              ></textarea>
+            </div>
+          </div>
+
+          <button class="submit-application" type="submit">
+            Submit application <span aria-hidden="true">↗</span>
+          </button>
+        </form>
+      </section>
+    </main>
   </body>
 </html>

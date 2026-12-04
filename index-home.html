@@ -8,7 +8,7 @@
     <meta content="Themesdesign" name="author" />
     <title>TAMAM</title>
     
-    <link rel="shortcut icon" href="picture/logo.png">
+    <link rel="icon" type="image/svg+xml" href="picture/tamam-logo.svg">
     <link rel="stylesheet" href="css/css/style.css" type="text/css" />
     <link rel="stylesheet" href="css/css/responsive.css" type="text/css" />
     <link rel="stylesheet" href="css/css/bootstrap.min.css" type="text/css" />
@@ -16,197 +16,220 @@
     <link rel="stylesheet" href="css/style.min.css" type="text/css" />
     <link rel="stylesheet" href="css/style1.css" type="text/css" />
     <link rel="stylesheet" href="css/css/meanmenu.css" type="text/css" />
-    <link rel="stylesheet" href="style.css" />
     <link rel="stylesheet" href="home.css">
   </head>
-  <body >
-    <nav>
-        <div class="nav__header">
-          <div class="nav__logo">
-            <a href="#">
-              <img width="100px" src="picture/logo.png" alt="logo" />
-            </a>
+  <body>
+    <nav class="site-nav" id="navbar" aria-label="Main navigation">
+      <a class="nav__logo" href="#home" aria-label="Tamam Global Consult home">
+        <img src="picture/tamam-logo.svg" alt="Tamam Global Consult" />
+      </a>
+      <button
+        class="nav__menu__btn"
+        id="menu-btn"
+        type="button"
+        aria-label="Open navigation menu"
+        aria-controls="nav-links"
+        aria-expanded="false"
+      >
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+      <ul class="nav__links" id="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#about-me">About us</a></li>
+        <li><a class="nav-cta" href="#contact">Let’s talk <span aria-hidden="true">↗</span></a></li>
+      </ul>
+    </nav>
+    <header class="header__container" id="home">
+        <div class="header__image">
+          <img
+            src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=1200&q=85"
+            alt="Students studying together at a university"
+            fetchpriority="high"
+          />
+          <div class="hero-image-note">
+            <span class="hero-note-icon" aria-hidden="true">✓</span>
+            <span>
+              <strong>Here for every step</strong>
+              <small>From application to arrival</small>
+            </span>
           </div>
-          <div class="nav__menu__btn" id="menu-btn">
-            <i class="ri-menu-line"></i>
-          </div>
-        </div>
-        <ul class="nav__links" id="nav-links">
-          <li><a href="#">Home</a></li>
-          <li><a href="#">Services</a></li>
-          <li><a href="#">About Us</a></li>
-          <li><a href="#">Contact</a></li>
-        </ul>
-      </nav>
-      <header class="header__container" >
-        <div class="header__image"  >
-          <img src="picture/header.png" alt="header" />
         </div>
         <div class="header__content">
-          <h2>WELCOME TO TAMAM GLOBLE CONSULT Ltd.</h2>
+          <p class="hero-eyebrow"><span aria-hidden="true"></span> Your journey, made possible</p>
           <h1>
-            Unlock Endless Opportunities<br />
-            <span class="h1__span-1">For Study & Travel</span>
-            <span class="h1__span-2">With Our Expert Guidance</span>
+            Your next chapter<br />
+            <span class="h1__span-1">starts abroad.</span>
           </h1>
           <p>
-            From hassle-free visa applications to studying abroad, budget-friendly flights, and customized travel experiences, we provide everything you need for a seamless journey. Let’s turn your dreams into reality with our expert consultancy and tailored solutions.
+            From university applications and visa guidance to flights and travel planning, we make the journey abroad feel clear, supported, and entirely yours.
           </p>
-          
-          <div class="header__btn">
-            <button class="btn">Learn More</button>
+          <div class="header__btn hero-actions">
+            <a class="btn" href="#services">Explore our services <span aria-hidden="true">↗</span></a>
+            <a class="hero-secondary-link" href="#contact">Talk to an advisor</a>
           </div>
-          <ul class="socials">
-            <li>
-              <a href="#"><i class="ri-facebook-circle-fill"></i></a>
-            </li>
-            <li>
-              <a href="#"><i class="ri-twitter-fill"></i></a>
-            </li>
-            <li>
-              <a href="#"><i class="ri-youtube-fill"></i></a>
-            </li>
+          <ul class="hero-highlights" aria-label="Our support">
+            <li><span aria-hidden="true">01</span> Study abroad</li>
+            <li><span aria-hidden="true">02</span> Visa support</li>
+            <li><span aria-hidden="true">03</span> Travel planning</li>
           </ul>
-         
         </div>
       </header>
-    <center>
-      <div id="service" class="our-services">
-      
-    <center>
-      <div id="service" class="our-services">
-      
-      
- <!-- start service -->
-<section class="section service" id="services">
-    <!-- start container -->
-    <div class="container">
-        <div class="row justify-content-center">
-            <div class="col-lg-6">
-                <div class="text-center mb-5">
-                    <h6 class="mb-0 text-muted fs-15">WHAT WE OFFER</h6>
-                    <h2>Affordable Services</h2>
-                    <p class="para-width text-muted mb-0 fs-15">
-                        A Private Limited is the most popular type of partnership Malta. The limited liability is, in fact, the only type of company allowed by Companies.
-                    </p>
-                </div>
-            </div>
+    <section class="offers-section" id="services" aria-labelledby="offers-title">
+      <div class="offers-shell">
+        <div class="offers-heading">
+          <div>
+            <p class="offers-eyebrow"><span aria-hidden="true"></span> What we offer</p>
+            <h2 id="offers-title">Affordable services.<br /><span>Support that goes further.</span></h2>
+          </div>
+          <p class="offers-intro">
+            Wherever your plans take you, get practical guidance for the steps
+            that make the journey possible.
+          </p>
         </div>
 
-        <div class="row">
-            <div class="col-lg-4">
-                <a href="flightticket.html" class="text-decoration-none">
-                    <div class="info-item box-shadow mt-4 pt-2">
-                        <div class="p-4">
-                            <div class="research avatar-sm bg-soft-purple text-center">
-                                <i class="mdi mdi-cached fs-24 text-purple"></i>
-                            </div>
-                            <h6 class="mt-4">Book Flight Ticket</h6>
-                            <p class="text-muted fs-15">We use a customized application specifically designed for testing.</p>
-                        </div>
-                    </div>
-                </a>
+        <div class="offers-grid">
+          <a class="offer-card" href="flightticket.html">
+            <div class="offer-image">
+              <img
+                src="https://images.unsplash.com/photo-1436491865332-7a61a109cc05?auto=format&amp;fit=crop&amp;w=900&amp;q=85"
+                alt="Airplane wing above the clouds"
+                loading="lazy"
+              />
+              <span class="offer-number">01</span>
             </div>
+            <div class="offer-content">
+              <h3>Flight planning</h3>
+              <p>Explore route and fare options as you plan your next trip.</p>
+              <span class="offer-link">Explore service <span aria-hidden="true">↗</span></span>
+            </div>
+          </a>
 
-            <div class="col-lg-4">
-                <a href="visaapplication.html" class="text-decoration-none">
-                    <div class="info-item box-shadow mt-4 pt-2">
-                        <div class="p-4">
-                            <div class="research avatar-sm bg-soft-danger text-center">
-                                <i class="mdi mdi-comment-plus-outline fs-24 text-danger"></i>
-                            </div>
-                            <h6 class="mt-4">Visa Application</h6>
-                            <p class="text-muted fs-15">We use a customized application specifically designed for testing.</p>
-                        </div>
-                    </div>
-                </a>
+          <a class="offer-card" href="visaapplication.html">
+            <div class="offer-image">
+              <img
+                src="https://images.unsplash.com/photo-1554224155-6726b3ff858f?auto=format&amp;fit=crop&amp;w=900&amp;q=85"
+                alt="Documents laid out for careful review"
+                loading="lazy"
+              />
+              <span class="offer-number">02</span>
             </div>
+            <div class="offer-content">
+              <h3>Visa guidance</h3>
+              <p>Get organized around visa requirements, documents, and next steps.</p>
+              <span class="offer-link">Explore service <span aria-hidden="true">↗</span></span>
+            </div>
+          </a>
 
-            <div class="col-lg-4">
-                <a href="admission.html" class="text-decoration-none">
-                    <div class="info-item box-shadow mt-4 pt-2">
-                        <div class="p-4">
-                            <div class="research avatar-sm bg-soft-warning text-center">
-                                <i class="mdi mdi-layers fs-24 text-warning"></i>
-                            </div>
-                            <h6 class="mt-4">University Admission</h6>
-                            <p class="text-muted fs-15">We use a customized application specifically designed for testing.</p>
-                        </div>
-                    </div>
-                </a>
+          <a class="offer-card" href="admission.html">
+            <div class="offer-image">
+              <img
+                src="https://images.unsplash.com/photo-1523580494863-6f3031224c94?auto=format&amp;fit=crop&amp;w=900&amp;q=85"
+                alt="University graduates celebrating together"
+                loading="lazy"
+              />
+              <span class="offer-number">03</span>
             </div>
+            <div class="offer-content">
+              <h3>University admission</h3>
+              <p>Prepare for applications with help choosing programs and documents.</p>
+              <span class="offer-link">Explore service <span aria-hidden="true">↗</span></span>
+            </div>
+          </a>
+
+          <a class="offer-card" href="architectural-consultancy.html">
+            <div class="offer-image">
+              <img
+                src="https://images.unsplash.com/photo-1487958449943-2429e8be8625?auto=format&amp;fit=crop&amp;w=900&amp;q=85"
+                alt="Modern white architectural design"
+                loading="lazy"
+              />
+              <span class="offer-number">04</span>
+            </div>
+            <div class="offer-content">
+              <h3>Architectural consultancy</h3>
+              <p>Explore design guidance and architectural support for your space.</p>
+              <span class="offer-link">Explore service <span aria-hidden="true">↗</span></span>
+            </div>
+          </a>
+
+          <a class="offer-card" href="travel-guide.html">
+            <div class="offer-image">
+              <img
+                src="https://images.unsplash.com/photo-1476514525535-07fb3b4ae5f1?auto=format&amp;fit=crop&amp;w=900&amp;q=85"
+                alt="Scenic mountain lake on a travel route"
+                loading="lazy"
+              />
+              <span class="offer-number">05</span>
+            </div>
+            <div class="offer-content">
+              <h3>Travel guide</h3>
+              <p>Find practical guidance to help prepare for a smoother trip.</p>
+              <span class="offer-link">Explore service <span aria-hidden="true">↗</span></span>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section class="about-section" id="about-me" aria-labelledby="about-title">
+      <div class="about-shell">
+        <div class="about-visual">
+          <img
+            src="https://images.unsplash.com/photo-1521737711867-e3b97375f902?auto=format&amp;fit=crop&amp;w=1200&amp;q=85"
+            alt="A small team collaborating around a laptop"
+            loading="lazy"
+          />
+          <span class="about-visual-tag">Your next chapter, supported</span>
+          <div class="about-photo-caption">
+            <span class="about-caption-mark" aria-hidden="true">T</span>
+            <span>
+              <strong>Make your plans possible</strong>
+              <small>Guidance shaped around your goals</small>
+            </span>
+          </div>
         </div>
 
-        <div class="row">
-            <div class="col-lg-4">
-                <a href="architectural-consultancy.html" class="text-decoration-none">
-                    <div class="info-item box-shadow mt-4 pt-2">
-                        <div class="p-4">
-                            <div class="research avatar-sm bg-soft-blue text-center">
-                                <i class="mdi mdi-inbox-arrow-up fs-24 text-blue"></i>
-                            </div>
-                            <h6 class="mt-4">Architectural Consultancy</h6>
-                            <p class="text-muted fs-15">We use a customized application specifically designed for testing.</p>
-                        </div>
-                    </div>
-                </a>
-            </div>
+        <div class="about-copy">
+          <p class="about-eyebrow"><span aria-hidden="true"></span> About Tamam</p>
+          <h2 id="about-title">A confident start to <span>your story abroad.</span></h2>
+          <p class="about-lede">
+            Tamam Global Consult guides students pursuing higher education
+            abroad, making the journey clearer from university selection
+            through application.
+          </p>
 
-            <div class="col-lg-4">
-                <a href="travel-guide.html" class="text-decoration-none">
-                    <div class="info-item box-shadow mt-4 pt-2">
-                        <div class="p-4">
-                            <div class="research avatar-sm bg-soft-primary text-center">
-                                <i class="mdi mdi-chart-line fs-24 text-primary"></i>
-                            </div>
-                            <h6 class="mt-4">Travel Guide</h6>
-                            <p class="text-muted fs-15">We use a customized application specifically designed for testing.</p>
-                        </div>
-                    </div>
-                </a>
-            </div>
+          <div class="about-pillars">
+            <article class="about-pillar">
+              <span class="about-pillar-number">01</span>
+              <div>
+                <h3>Find the right fit</h3>
+                <p>Explore universities and programmes that match your goals.</p>
+              </div>
+            </article>
+            <article class="about-pillar">
+              <span class="about-pillar-number">02</span>
+              <div>
+                <h3>Navigate each step</h3>
+                <p>Get practical guidance as you prepare your applications.</p>
+              </div>
+            </article>
+          </div>
+
+          <p class="about-scholarship">
+            Through our university network, eligible students can explore
+            scholarship opportunities of up to 50% at select institutions.
+            Availability and eligibility vary by university.
+          </p>
+
+          <a class="about-cta" href="#contact">
+            Talk to an advisor <span aria-hidden="true">↗</span>
+          </a>
         </div>
-    </div>
-    <!-- end container -->
-</section>
-<!-- end service -->
-
-
-
-        </div>
-      </center>
-
-           <!-- About Me Start -->
-           <div id="about-me" class="about-me " style="margin-top: 100px; margin-bottom: 100px; background:#fff8db;">
-            <div class="container">
-                <div class="row justify-content-between align-items-center">
-                    <div class="col-lg-6 col-md-6">
-                        <div class="about-me-img mb-30">
-                            <img  src="picture/download.png" alt=""  >
-                        </div>
-                    </div>
-                    <div class="col-lg-5 col-md-6">
-                        <div class="about-me-caption">
-                            <div class="content">
-                                <h2>TAMAM GLOBAL CONSULT</h2>
-                                <p>
-                                    TAMAM GLOBAL CONSULT is a leading educational consultancy firm dedicated to guiding students through the journey of pursuing higher education abroad. With a strong focus on excellence and an in-depth understanding of international education, we provide comprehensive support from university selection to application.
-                                </p>
-                                <p class="more-text">
-                                    Our key services include assisting students in choosing the right universities and programs based on their academic background and career aspirations. Through our extensive network of global university partners, we ensure students have a wide range of options, considering factors such as rankings, accreditation, and facilities.
-                                </p>
-                                <p class="more-text">
-                                    We are proud to offer a proposal that secures admissions and provides <strong>up to 50% scholarships</strong> for prospective students at select universities. Through government-sponsored scholarship negotiations, we help students access substantial financial aid to support their academic pursuits.
-                                </p>
-                                
-                                <button class="read-more-btn" onclick="toggleText()">Read More</button>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-        <!-- About Me End -->
+      </div>
+    </section>
 
    <!--   <div class="about-us">
         <h2>About Us</h2>
@@ -235,78 +258,175 @@
         </p>
       </div>
           <div class="abooutme-img">
-            <img src="picture/logo.png" alt="me">
+            <img src="picture/tamam-logo.svg" alt="Tamam Global Consult">
           </div>
       </div>-->
 
 
 
 
-      <div class="location">
-        <h2>LOCATION</h2>
-        <div class="map">
-          <p>
-            <iframe
-              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3975.5861969885855!2d9.353022108864531!3d11.710681918820358!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x11abf022e136748b%3A0xbb9f7136df077c50!2sHasinah%20Confectionery%20and%20Restaurant!5e1!3m2!1sen!2s!4v1713838112824!5m2!1sen!2s"
-              width="80%"
-              height="600px"
-              style="border: 10"
-              allowfullscreen=""
-              loading="lazy"
-              referrerpolicy="no-referrer-when-downgrade"
-            ></iframe>
-          </p>
-        </div>
-      </div>
-      
+      <section class="location-section" id="location" aria-labelledby="location-title">
+        <div class="location-shell">
+          <div class="location-heading">
+            <div>
+              <p class="location-eyebrow"><span aria-hidden="true"></span> Our locations</p>
+              <h2 id="location-title">Close to home.<br /><span>Ready for what’s next.</span></h2>
+            </div>
+            <p class="location-intro">
+              Visit or reach out to our teams in Dutse, Abuja, and Kano. We’re
+              here to help you plan your next step.
+            </p>
+          </div>
 
-      <section class="location-hub">
-        <div class="location-details">
-          <h3>Main office</h3>
-          <p>Office 1, Dutse Local Government, Jigawa State, Nigeria</p>
-          <p><a href="mailto:hello@tokomoo.com">hello@tokomoo.com</a></p>
-        </div>
-        <div class="location-details">
-          <h3>Abuja Office</h3>
-          <p>Plot 123, Jabi District, Abuja, Nigeria</p>
-          <br>
-          <p><a href="mailto:abuja@tamamglobal.com">abuja@tamamglobal.com</a></p>
-        </div>
-        <div class="location-details">
-          <h3>Kano Office</h3>
-          <p>Plot 45, Nassarawa Road, Kano State, Nigeria</p>
-          <p><a href="mailto:kano@tamamglobal.com">kano@tamamglobal.com</a></p>
+          <div class="location-layout">
+            <div class="location-map-card">
+              <div class="location-map-heading">
+                <span class="location-map-pin" aria-hidden="true">⌖</span>
+                <div>
+                  <span>Main office</span>
+                  <strong>Dutse, Jigawa State</strong>
+                </div>
+                <a
+                  href="https://www.google.com/maps/search/?api=1&amp;query=Dutse%2C%20Jigawa%20State%2C%20Nigeria"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label="Open Dutse in Google Maps"
+                >
+                  Open map <span aria-hidden="true">↗</span>
+                </a>
+              </div>
+              <iframe
+                title="Map of Dutse, Jigawa State, Nigeria"
+                src="https://www.google.com/maps?q=Dutse%2C%20Jigawa%20State%2C%20Nigeria&amp;z=13&amp;output=embed"
+                loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade"
+                allowfullscreen
+              ></iframe>
+            </div>
+
+            <div class="location-offices" aria-label="Tamam office contacts">
+              <article class="location-office">
+                <div class="location-office-heading">
+                  <span>01</span>
+                  <h3>Main office</h3>
+                </div>
+                <address>Office 1, Dutse Local Government, Jigawa State, Nigeria</address>
+                <a href="mailto:hello@tokomoo.com">
+                  hello@tokomoo.com <span aria-hidden="true">↗</span>
+                </a>
+              </article>
+
+              <article class="location-office">
+                <div class="location-office-heading">
+                  <span>02</span>
+                  <h3>Abuja office</h3>
+                </div>
+                <address>Plot 123, Jabi District, Abuja, Nigeria</address>
+                <a href="mailto:abuja@tamamglobal.com">
+                  abuja@tamamglobal.com <span aria-hidden="true">↗</span>
+                </a>
+              </article>
+
+              <article class="location-office">
+                <div class="location-office-heading">
+                  <span>03</span>
+                  <h3>Kano office</h3>
+                </div>
+                <address>Plot 45, Nassarawa Road, Kano State, Nigeria</address>
+                <a href="mailto:kano@tamamglobal.com">
+                  kano@tamamglobal.com <span aria-hidden="true">↗</span>
+                </a>
+              </article>
+            </div>
+          </div>
         </div>
       </section>
-      <section class="faq-hub">
-        <h2>Frequently asked questions</h2>
-        <div class="faq-entry1">
-          <h4>What Is Meant By a Step-by-Step Process?</h4>
-          <p>
-            Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut elit
-            tellus, luctus nec ullamcorper mattis, pulvinar dapibus leo.
-          </p>
-        </div>
-        <div class="faq-entry1">
-          <h4>Can I cancel my order?</h4>
-          <p>
-            Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut elit
-            tellus, luctus nec ullamcorper mattis, pulvinar dapibus leo.
-          </p>
-        </div>
-        <div class="faq-entry1">
-          <h4>Are There Offices in Other Areas?</h4>
-          <p>
-            Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut elit
-            tellus, luctus nec ullamcorper mattis, pulvinar dapibus leo.
-          </p>
-        </div>
-        <div class="faq-entry1">
-          <h4>Can I rent directly from the factory?</h4>
-          <p>
-            Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut elit
-            tellus, luctus nec ullamcorper mattis, pulvinar dapibus leo.
-          </p>
+      <section class="faq-section" id="faq" aria-labelledby="faq-title">
+        <div class="faq-shell">
+          <div class="faq-intro">
+            <p class="faq-eyebrow"><span aria-hidden="true"></span> A few things to know</p>
+            <h2 id="faq-title">Frequently asked <span>questions.</span></h2>
+            <p>
+              Quick answers about studying abroad, applications, scholarships,
+              and planning your next step with Tamam.
+            </p>
+            <a class="faq-contact" href="#contact">
+              Still have a question? <span class="faq-contact-label">Talk to our team</span>
+              <span class="faq-contact-arrow" aria-hidden="true">↗</span>
+            </a>
+          </div>
+
+          <div class="faq-list">
+            <details class="faq-item" open>
+              <summary>
+                <span>How do I get started with Tamam?</span>
+                <span class="faq-icon" aria-hidden="true"></span>
+              </summary>
+              <div class="faq-answer">
+                <p>
+                  Tell us about your study goals and preferred destination.
+                  We can discuss university options, application steps, and the
+                  support that may fit your plans.
+                </p>
+              </div>
+            </details>
+
+            <details class="faq-item">
+              <summary>
+                <span>Can you help me choose a university or programme?</span>
+                <span class="faq-icon" aria-hidden="true"></span>
+              </summary>
+              <div class="faq-answer">
+                <p>
+                  Yes. We help students explore universities and programmes
+                  based on their academic background, goals, and destination
+                  preferences.
+                </p>
+              </div>
+            </details>
+
+            <details class="faq-item">
+              <summary>
+                <span>Are scholarships available?</span>
+                <span class="faq-icon" aria-hidden="true"></span>
+              </summary>
+              <div class="faq-answer">
+                <p>
+                  Scholarship opportunities may be available at select
+                  universities, including awards of up to 50%. Eligibility,
+                  award amounts, and terms are set by each institution, so
+                  availability is not guaranteed.
+                </p>
+              </div>
+            </details>
+
+            <details class="faq-item">
+              <summary>
+                <span>Can you help with visas and flight planning?</span>
+                <span class="faq-icon" aria-hidden="true"></span>
+              </summary>
+              <div class="faq-answer">
+                <p>
+                  We offer visa application guidance and flight planning.
+                  Visa decisions are made by the relevant authorities, and a
+                  flight request does not reserve a seat or issue a ticket.
+                </p>
+              </div>
+            </details>
+
+            <details class="faq-item">
+              <summary>
+                <span>Where can I find your offices?</span>
+                <span class="faq-icon" aria-hidden="true"></span>
+              </summary>
+              <div class="faq-answer">
+                <p>
+                  Our offices are in Dutse, Abuja, and Kano. You can find each
+                  address and email in the Locations section above.
+                </p>
+              </div>
+            </details>
+          </div>
         </div>
       </section>
      
@@ -440,7 +560,7 @@
             <div class="col-lg-3">
                 <div class="mt-5">
                     <a class=" logo text-uppercase" href="index.html">
-                        <img src="picture/logo.png" class="logo-light" alt="" height="32">
+                        <img src="picture/tamam-logo-light.svg" class="logo-light" alt="Tamam Global Consult" height="32">
                         <!-- <img src="images/logo-light.png" class="logo-dark" alt="" height="28"> -->
                     </a>
                     <p class="fs-15 text-white-50 mt-4">A Private Limited is the most popular type of partnership
@@ -480,7 +600,7 @@
 
                 </div>
             </div>
-            <div class="col-lg-2 mt-4">
+            <div class="col-lg-3 mt-4">
                 <h5 class="text-white">Company</h5>
 
                 <ul class="footer-text list-unstyled mt-4">
@@ -493,28 +613,7 @@
 
             </div>
 
-            <div class="col-lg-3 mt-4">
-                <h5 class="text-white">Linkedin</h5>
-                <div class="row">
-                    <div class="col-lg-10">
-                        <div class="linkedin-box mt-4">
-                            <p class="mb-0 text-white-50 fs-15 mb-2">The full monty spiffing good time .</p>
-                            <a href="#" class="fs-15">@Harold.com</a>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="linkedin-content d-flex align-items-center">
-                    <div class="icon">
-                        <i class="mdi mdi-linkedin text-white fs-40"></i>
-                    </div>
-                    <div class="icon-content ms-2">
-                        <a href="#" class="text-white-50">Linkedin</a>
-                    </div>
-                </div>
-            </div>
-
-            <div class="col-lg-4 mt-4">
+            <div class="col-lg-6 mt-4">
                 <h5 class="text-white">Sign up</h5>
                 <p class="mb-0 text-white-50 mt-4">Follow our newsletter to stay updated about agency.</p>
                 <div class="input-group my-3">
@@ -554,22 +653,6 @@
 
   <!-- App Js -->
   <script src="js/app.js"></script>
-  <script>
-    function toggleText() {
-        const moreText = document.querySelectorAll('.more-text');
-        const btn = document.querySelector('.read-more-btn');
-
-        moreText.forEach(text => {
-            if (text.style.display === "none" || text.style.display === "") {
-                text.style.display = "block";
-                btn.textContent = "Read Less";
-            } else {
-                text.style.display = "none";
-                btn.textContent = "Read More";
-            }
-        });
-    }
-</script>
   </body>
 
 
@@ -578,34 +661,6 @@
 
   <!-- 
   <script>
-    // Select all FAQ entries
-    const faqEntries = document.querySelectorAll(".faq-entry1");
-
-    // Add click event listener to each FAQ entry
-    faqEntries.forEach((entry) => {
-      entry.addEventListener("click", () => {
-        // Toggle the active class to expand/collapse the answer
-        entry.classList.toggle("active");
-
-        // Get the answer element (assumes it's the next sibling)
-        const answer = entry.querySelector("p");
-
-        if (entry.classList.contains("active")) {
-          // Expand the answer if the entry is active
-          answer.style.maxHeight = answer.scrollHeight + "px";
-        } else {
-          // Collapse the answer if the entry is not active
-          answer.style.maxHeight = "0";
-        }
-      });
-    });
-
-
-
-
-
-
- 
       // 07. Counter Activation
       const counter_1 = window.counterUp.default
        const counter_cb = entries => {

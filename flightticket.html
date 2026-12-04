@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Share your flight preferences with Tamam Global Consult."
+    />
+    <title>Flight Request | Tamam Global Consult</title>
+    <link rel="stylesheet" href="css/css/admission.css" />
+  </head>
+  <body>
+    <header class="application-nav">
+      <a class="application-brand" href="index-home.html" aria-label="Tamam Global Consult home">
+        <img src="picture/tamam-logo.svg" alt="Tamam Global Consult" />
+      </a>
+      <a class="back-home" href="index-home.html">
+        Back to home <span aria-hidden="true">↗</span>
+      </a>
+    </header>
+
+    <main class="application-layout">
+      <section class="application-intro" aria-labelledby="flight-title">
+        <p class="eyebrow"><span aria-hidden="true"></span> Flight planning</p>
+        <h1 id="flight-title">The world is closer <span>than you think.</span></h1>
+        <p class="intro-copy">
+          Share where you’re going and the kind of trip you have in mind. Use
+          the form to outline your preferences before speaking with our team.
+        </p>
+
+        <figure class="application-photo">
+          <img
+            src="https://images.unsplash.com/photo-1436491865332-7a61a109cc05?auto=format&fit=crop&w=1200&q=85"
+            alt="View of the sky and clouds from an airplane"
+            loading="lazy"
+          />
+          <figcaption>
+            <span class="photo-check" aria-hidden="true">↗</span>
+            Thoughtful travel planning, from takeoff to arrival
+          </figcaption>
+        </figure>
+
+        <p class="application-step">
+          <span>01</span>
+          Start with your route and preferred travel dates.
+        </p>
+      </section>
+
+      <section class="application-card" aria-labelledby="form-title">
+        <div class="form-heading">
+          <p class="form-kicker">Flight request</p>
+          <h2 id="form-title">Plan your next flight</h2>
+          <p>Tell us what you need for your journey.</p>
+        </div>
+
+        <form class="application-form">
+          <div class="field-grid">
+            <div class="form-field">
+              <label for="trip-type">Trip type</label>
+              <select id="trip-type" required>
+                <option>Round trip</option>
+                <option>One way</option>
+                <option>Multi-city</option>
+              </select>
+            </div>
+
+            <div class="form-field">
+              <label for="cabin-class">Cabin class</label>
+              <select id="cabin-class" required>
+                <option>Economy</option>
+                <option>Premium economy</option>
+                <option>Business</option>
+                <option>First class</option>
+              </select>
+            </div>
+
+            <div class="form-field">
+              <label for="origin">From</label>
+              <input
+                type="text"
+                id="origin"
+                placeholder="City or airport"
+                autocomplete="off"
+                required
+              />
+            </div>
+
+            <div class="form-field">
+              <label for="destination">To</label>
+              <input
+                type="text"
+                id="destination"
+                placeholder="City or airport"
+                autocomplete="off"
+                required
+              />
+            </div>
+
+            <div class="form-field">
+              <label for="departure-date">Departure date</label>
+              <input type="date" id="departure-date" required />
+            </div>
+
+            <div class="form-field">
+              <label for="return-date">Return date</label>
+              <input type="date" id="return-date" />
+            </div>
+
+            <div class="form-field">
+              <label for="adults">Adults</label>
+              <input type="number" id="adults" min="1" value="1" required />
+            </div>
+
+            <div class="form-field">
+              <label for="children">Children</label>
+              <input type="number" id="children" min="0" value="0" />
+            </div>
+
+            <div class="form-field">
+              <label for="passenger-name">Passenger name</label>
+              <input
+                type="text"
+                id="passenger-name"
+                placeholder="As shown on travel document"
+                autocomplete="name"
+                required
+              />
+            </div>
+
+            <div class="form-field">
+              <label for="email">Email address</label>
+              <input
+                type="email"
+                id="email"
+                placeholder="you@example.com"
+                autocomplete="email"
+                required
+              />
+            </div>
+
+            <div class="form-field field-wide">
+              <label for="flight-notes">Additional preferences</label>
+              <textarea
+                id="flight-notes"
+                rows="4"
+                placeholder="Preferred airlines, timing, or other requests"
+              ></textarea>
+            </div>
+          </div>
+
+          <button class="submit-application" type="submit">
+            Request flight options <span aria-hidden="true">↗</span>
+          </button>
+          <p class="form-note">
+            This form does not reserve a seat or issue a ticket. Your booking
+            is confirmed only after the details are reviewed with you.
+          </p>
+        </form>
+      </section>
+    </main>
+  </body>
+</html>

@@ -3,58 +3,47 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <!-- Font Awesome CSS -->
-    <link
-      rel="stylesheet"
-      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css"
-    />
-    <!-- Your custom CSS -->
     <link rel="stylesheet" href="login.css" />
-    <title>TAMAM Login Page | AsmrProg</title>
+    <title>Sign in | Tamam Global Consult</title>
   </head>
   <body>
+    <a class="auth-brand" href="index-home.html" aria-label="Tamam Global Consult home">
+      <img src="picture/tamam-logo.svg" alt="Tamam Global Consult" />
+    </a>
     <div class="container" id="container">
       <!-- Sign Up Form -->
       <div class="form-container sign-up">
-        <form>
-          <h1>Create Account</h1>
-          <div class="social-icons">
-            <a href="#" class="icon"
-              ><i class="fa-brands fa-google-plus-g"></i
-            ></a>
-            <a href="#" class="icon"><i class="fa-brands fa-facebook-f"></i></a>
-            <a href="#" class="icon"><i class="fa-brands fa-github"></i></a>
-            <a href="#" class="icon"
-              ><i class="fa-brands fa-linkedin-in"></i
-            ></a>
-          </div>
-          <span>or use your email for registration</span>
-          <input type="text" placeholder="Name" />
-          <input type="email" placeholder="Email" />
-          <input type="password" placeholder="Password" />
+        <form aria-label="Create an account">
+          <p class="form-kicker">Join Tamam</p>
+          <h1>Create your account</h1>
+          <p class="form-intro">Start planning your study and travel journey.</p>
+          <label class="visually-hidden" for="signup-name">Your name</label>
+          <input id="signup-name" type="text" placeholder="Your name" autocomplete="name" required />
+          <label class="visually-hidden" for="signup-email">Email address</label>
+          <input id="signup-email" type="email" placeholder="Email address" autocomplete="email" required />
+          <label class="visually-hidden" for="signup-password">Create a password</label>
+          <input id="signup-password" type="password" placeholder="Create a password" autocomplete="new-password" required />
           <button class="btn" type="button" id="signup-btn">Sign Up</button>
+          <button class="mobile-auth-switch" id="mobile-login" type="button">
+            Already have an account? <span>Sign in</span>
+          </button>
         </form>
       </div>
 
       <!-- Sign In Form -->
       <div class="form-container sign-in">
-        <form>
-          <h1>Sign In</h1>
-          <div class="social-icons">
-            <a href="#" class="icon"
-              ><i class="fa-brands fa-google-plus-g"></i
-            ></a>
-            <a href="#" class="icon"><i class="fa-brands fa-facebook-f"></i></a>
-            <a href="#" class="icon"><i class="fa-brands fa-github"></i></a>
-            <a href="#" class="icon"
-              ><i class="fa-brands fa-linkedin-in"></i
-            ></a>
-          </div>
-          <span>or use your email and password</span>
-          <input type="email" placeholder="Email" />
-          <input type="password" placeholder="Password" />
-          <a href="#">Forget Your Password?</a>
+        <form aria-label="Sign in">
+          <p class="form-kicker">Welcome back</p>
+          <h1>Sign in to Tamam</h1>
+          <p class="form-intro">Continue where your next chapter begins.</p>
+          <label class="visually-hidden" for="signin-email">Email address</label>
+          <input id="signin-email" type="email" placeholder="Email address" autocomplete="email" required />
+          <label class="visually-hidden" for="signin-password">Password</label>
+          <input id="signin-password" type="password" placeholder="Password" autocomplete="current-password" required />
           <button class="btn" type="button" id="signin-btn">Sign In</button>
+          <button class="mobile-auth-switch" id="mobile-register" type="button">
+            New to Tamam? <span>Create an account</span>
+          </button>
         </form>
       </div>
 
@@ -63,64 +52,20 @@
         <div class="toggle">
           <div class="toggle-panel toggle-left">
             <h1>Welcome Back!</h1>
-            <p>Enter your personal details to use all of site features</p>
-            <button id="login-btn">Login</button>
+            <p>Sign in and keep moving toward the opportunities ahead.</p>
+            <button id="login-btn" type="button">Sign in</button>
           </div>
           <div class="toggle-panel toggle-right">
-            <h1>Hello, Friend!</h1>
+            <h1>Your next chapter starts here.</h1>
             <p>
-              Register with your personal details to use all of site features
+              Create an account and take the first step toward studying and travelling abroad.
             </p>
-            <button class="hidden" id="register">Sign Up</button>
+            <button class="hidden" id="register" type="button">Create account</button>
           </div>
         </div>
       </div>
     </div>
 
-    <!-- Inline Script -->
     <script src="script.js"></script>
-    <script>
-      // Start the server
-
-      document
-        .getElementById("signup-btn")
-        .addEventListener("click", function () {
-          window.location.href = "home.html";
-        });
-
-      // This function should be replaced with your actual validation logic.
-      function validateCredentials() {
-        // For demonstration, we'll always return true.
-        return true;
-      }
-
-      // This function redirects the user to index.html if validation passes.
-      function redirectToIndex() {
-        if (validateCredentials()) {
-          window.location.href = "index-home.html";
-        } else {
-          alert("Validation failed. Please try again.");
-        }
-      }
-
-      // Attach event listeners once the DOM is fully loaded.
-      document.addEventListener("DOMContentLoaded", function () {
-        // Retrieve the buttons by their IDs.
-        const loginBtn = document.getElementById("login-btn");
-        const signupBtn = document.getElementById("signup-btn");
-        const signinBtn = document.getElementById("signin-btn");
-
-        // Attach the click event listeners if the elements exist.
-        if (loginBtn) {
-          loginBtn.addEventListener("click", redirectToIndex);
-        }
-        if (signupBtn) {
-          signupBtn.addEventListener("click", redirectToIndex);
-        }
-        if (signinBtn) {
-          signinBtn.addEventListener("click", redirectToIndex);
-        }
-      });
-    </script>
   </body>
 </html>
